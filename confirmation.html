@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Confirmation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🎟️ BookMyShowcase</h1>
+
+    <p>Your Booking Journey Ends Here!</p>
+
+</header>
+
+<section class="container success">
+
+    <h1>✓ Booking Confirmed!</h1>
+
+    <h2>Thank You for Booking!</h2>
+
+    <p>Name: <strong id="customer"></strong></p>
+
+    <p>Event: <strong id="eventName"></strong></p>
+
+    <p>Tickets: <strong id="ticketCount"></strong></p>
+
+    <p>Ticket Price: ₹<strong id="ticketPrice"></strong></p>
+
+    <h2>Total Amount: ₹<span id="totalAmount"></span></h2>
+
+    <div class="qr-code">
+        <h2>Booking QR Code</h2>
+        <img
+            src="https://img.magnific.com/premium-vector/vector-illustration-digital-qr-code-scan-icon-isolated_759707-8383.jpg?semt=ais_hybrid&amp;w=740&amp;q=80"
+            alt="Sample QR code illustration; not a scannable payment code"
+        >
+        <p>Sample QR code image</p>
+    </div>
+
+    <button onclick="window.location.href='index.html#booking'">
+        Book Another Event
+    </button>
+
+</section>
+
+<footer>
+
+    <p>© 2026 BookMyShowcase</p>
+
+</footer>
+<script src="confirmation.js"></script>
+
+
+</body>
+
+</html>
